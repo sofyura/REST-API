@@ -25,13 +25,16 @@
    ```bash
    composer install
 3. Настройте окружение:
+   ```bash
    cp .env.example .env
    # Убедитесь, что в .env установлены настройки для SQLite:
    # DB_CONNECTION=sqlite**
 4. Подготовьте базу данных:
+   ```bash
    touch database/database.sqlite
    php artisan migrate
 5. Запустите локальный сервер:
+   ```bash
    php artisan serve
 
 ## API Эндпоинты
